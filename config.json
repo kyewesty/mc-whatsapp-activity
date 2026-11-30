@@ -1,0 +1,65 @@
+{
+  "workflowApiVersion": "1.1",
+  "metaData": {
+    "icon": "https://kyewesty.github.io/mc-whatsapp-activity/images/icon.png",
+    "iconSmall": "https://kyewesty.github.io/mc-whatsapp-activity/images/icon.png",
+    "category": "message"
+  },
+  "type": "REST",
+  "lang": {
+    "en-US": {
+      "name": "WhatsApp Hello World",
+      "description": "POC activity: calls a CloudPage and returns 200. Sends nothing."
+    }
+  },
+  "arguments": {
+    "execute": {
+      "inArguments": [
+        { "contactKey": "{{Contact.Key}}" }
+      ],
+      "outArguments": [],
+      "url": "https://cloud.business.gotyme.co.za/WA_test_V1",
+      "verb": "POST",
+      "body": "",
+      "header": "",
+      "format": "json",
+      "useJwt": false,
+      "timeout": 10000
+    }
+  },
+  "configurationArguments": {
+    "applicationExtensionKey": "REPLACE_WITH_KEY_FROM_INSTALLED_PACKAGE",
+    "save": { "url": "https://cloud.business.gotyme.co.za/WA_test_V1" },
+    "publish": { "url": "https://cloud.business.gotyme.co.za/WA_test_V1" },
+    "validate": { "url": "https://cloud.business.gotyme.co.za/WA_test_V1" },
+    "stop": { "url": "https://cloud.business.gotyme.co.za/WA_test_V1" }
+  },
+  "edit": {
+    "url": "https://kyewesty.github.io/mc-whatsapp-activity/index.html",
+    "height": 400,
+    "width": 600
+  },
+  "userInterfaces": {
+    "configModal": {
+      "height": 400,
+      "width": 600,
+      "fullscreen": false
+    }
+  },
+  "schema": {
+    "arguments": {
+      "execute": {
+        "inArguments": [
+          {
+            "contactKey": {
+              "dataType": "Text",
+              "isNullable": false,
+              "direction": "in"
+            }
+          }
+        ],
+        "outArguments": []
+      }
+    }
+  }
+}
