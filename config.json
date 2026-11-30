@@ -28,7 +28,7 @@
     }
   },
   "configurationArguments": {
-    "applicationExtensionKey": "REPLACE_WITH_KEY_FROM_INSTALLED_PACKAGE",
+    "applicationExtensionKey": "d3af52da-6375-4ede-9914-fec45544106f",
     "save": { "url": "https://cloud.business.gotyme.co.za/WA_test_V1" },
     "publish": { "url": "https://cloud.business.gotyme.co.za/WA_test_V1" },
     "validate": { "url": "https://cloud.business.gotyme.co.za/WA_test_V1" },
